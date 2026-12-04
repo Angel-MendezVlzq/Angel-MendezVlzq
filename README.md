@@ -31,13 +31,10 @@
 
 <br/>
 
-<div align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=Angel-MendezVlzq&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Angel-MendezVlzq&layout=compact&theme=tokyonight"/>
-</div>
+
 
 <br/>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A1B9A,100:22314E&height=100&section=footer" width="100%" />
+ 
 </div>
